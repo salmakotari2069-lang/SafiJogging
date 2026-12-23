@@ -1,5 +1,5 @@
 # SafiJogging 🏃
-Application Android (Kotlin) pour un club de course de Safi. Elle demande la permission de localisation avec EasyPermissions
+Application Android (Kotlin) pour un club de course de safi. elle demande la permission de localisation avec EasyPermissions
 
 ## Fonctionnalités
 - Demande la permission de localisation
