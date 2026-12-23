@@ -9,7 +9,7 @@ Application Android (Kotlin) pour un club de course de safi. elle demande la per
 - Ouvre les paramètres après deux refus
 
 ## Technologies
-- Kotlin et XML (Empty Views Activity)
+- Kotlin et XML (Empty Views Activity) 
 - Android API 24 minimum
 - EasyPermissions 3.0.0
 
